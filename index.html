@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ゲストハウス いわしろの家｜二本松市のゲストハウス</title>
+<meta name="description" content="福島県二本松市・岩代地域の里山にあるゲストハウスです。部屋はすべて個室で、洋室6,000円〜、和室7,000円〜（税込）。地域の農家さんが講師の農業体験や、二本松駅からの送迎もあります。ご予約は電話かメールでどうぞ。">
+<meta property="og:title" content="ゲストハウス いわしろの家｜二本松市のゲストハウス">
+<meta property="og:description" content="日本の原風景が残る、岩代の里山に泊まる。全室個室、農家さんに習う農業体験もあるゲストハウスです。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?q=80&amp;w=1600&amp;auto=format&amp;fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23283650'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23fdf7ed' font-family='serif'%3Eい%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&amp;family=Shippori+Mincho:wght@500;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "ゲストハウス いわしろの家",
+  "address": { "@type": "PostalAddress", "addressRegion": "福島県", "addressLocality": "二本松市", "streetAddress": "西新殿字母養内25" },
+  "telephone": "080-6372-0832",
+  "email": "yourhome.iwashiro@gmail.com",
+  "checkinTime": "15:00",
+  "checkoutTime": "10:00"
+}
+</script>
+<style>
+:root {
+  /* 色：生成り・藍・山桜の紅（紅はCTAボタンだけ） */
+  --paper: #fdf7ed;
+  --paper-deep: #ece7dd;
+  --ink: #283650;
+  --ink-mid: #455c82;
+  --accent: #ad4558;
+  --on-accent: #ffffff;
+  --line: rgba(40, 54, 80, .28);
+  --line-inv: rgba(253, 247, 237, .3);
+  /* 部屋の布団からとった藍の縞 */
+  --stripe: repeating-linear-gradient(90deg, #2c3c5b 0 5px, #455c82 5px 7px, #34476a 7px 13px, #8f9aad 13px 14px, #34476a 14px 18px);
+  /* 文字 */
+  --serif: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --sans: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --fs-xl: 46px;
+  --fs-l: 32px;
+  --fs-h: 26px;
+  --fs-s: 20px;
+  --fs-b: 16px;
+  --fs-n: 12px;
+  /* 余白・角 */
+  --pad: 20px;
+  --section: 96px;
+  --radius: 0;
+  --bar: 56px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom)); background: var(--paper); color: var(--ink); font: 400 var(--fs-b)/1.8 var(--sans); line-break: strict; overflow-wrap: anywhere; text-wrap: pretty; }
+h1, h2, h3, p, dl, dd, ul, figure { margin: 0; }
+ul { padding: 0; list-style: none; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 700; line-height: 1.4; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; background: #8f9aad; filter: saturate(.8) contrast(1.05); }
+a { color: inherit; text-underline-offset: 4px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.wrap { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 var(--pad); }
+.section { padding: var(--section) 0; }
+.dark { background: var(--ink); color: var(--paper); --line: var(--line-inv); }
+.tint { background: var(--paper-deep); }
+.phrase { display: inline-block; }
+.label { margin-bottom: 16px; font: 500 var(--fs-n)/1.4 var(--serif); letter-spacing: .24em; }
+.title { font-size: var(--fs-h); letter-spacing: .08em; }
+.lead { margin-top: 24px; }
+.link { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* ボタン */
+.buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.button { display: flex; align-items: center; justify-content: center; min-height: 56px; padding: 8px; border: 1px solid currentColor; border-radius: var(--radius); font-size: 14px; font-weight: 500; line-height: 1.4; text-align: center; text-decoration: none; white-space: nowrap; transition: opacity .3s ease; }
+.button:hover { opacity: .84; }
+.button-tel { border-color: var(--accent); background: var(--accent); color: var(--on-accent); }
+
+/* ヘッダー */
+.header { position: absolute; z-index: 3; inset: 0 0 auto; color: var(--paper); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; }
+.brand { font: 700 14px/1.4 var(--serif); letter-spacing: .08em; white-space: nowrap; }
+.header-tel { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid currentColor; border-radius: var(--radius); font-size: 14px; font-weight: 500; text-decoration: none; white-space: nowrap; }
+
+/* ファーストビュー：里山の写真を藍で染める */
+.hero { position: relative; display: flex; min-height: 100vh; min-height: 100svh; overflow: hidden; background: var(--ink-mid); color: var(--paper); }
+.dyed { position: absolute; inset: 0; background: var(--ink-mid); }
+.dyed img { background: none; filter: saturate(.8) brightness(1.6); mix-blend-mode: multiply; }
+.hero .dyed img { object-position: 38% 50%; animation: zoom 20s ease-out both; }
+.dyed::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(40, 54, 80, .16), rgba(40, 54, 80, 0) 30%, rgba(40, 54, 80, .1) 60%, rgba(40, 54, 80, .9)); }
+.hero-inner { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; padding-top: 80px; padding-bottom: calc(var(--bar) + 16px + env(safe-area-inset-bottom)); }
+.cover { display: flex; flex-direction: row-reverse; justify-content: space-between; }
+.hero-name { writing-mode: vertical-rl; white-space: nowrap; line-height: 1.2; }
+.hero-kind { display: block; margin-left: 8px; font-size: 14px; font-weight: 500; letter-spacing: .32em; }
+.hero-brand { display: block; font-size: var(--fs-xl); letter-spacing: .12em; }
+.hero-copy { writing-mode: vertical-rl; align-self: flex-end; font: 700 22px/1.9 var(--serif); letter-spacing: .12em; white-space: nowrap; }
+.hero-copy .phrase:last-child { padding-top: 1.5em; }
+.hero-sub { margin-bottom: 16px; line-height: 1.7; }
+@keyframes zoom { from { transform: scale(1); } to { transform: scale(1.08); } }
+
+/* 選ばれる理由 */
+.reason-number { display: block; font: 500 var(--fs-l)/1 var(--serif); }
+.reason h3 { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line); font-size: var(--fs-s); letter-spacing: .08em; }
+.reason p { margin-top: 16px; }
+.reason-first { margin-top: 64px; }
+.seasons { display: grid; grid-template-columns: repeat(4, 1fr); height: 400px; margin: 40px 0 64px; }
+.season { position: relative; overflow: hidden; }
+.season + .season { border-left: 1px solid var(--paper); }
+.season::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(40, 54, 80, 0) 30%, rgba(40, 54, 80, .72) 68%, rgba(40, 54, 80, .9)); }
+.season figcaption { position: absolute; z-index: 1; right: 0; bottom: 24px; left: 0; display: flex; align-items: center; justify-content: flex-start; gap: 8px; height: 104px; margin: 0 auto; color: var(--paper); font: 500 14px/1.4 var(--serif); letter-spacing: .16em; writing-mode: vertical-rl; }
+.season strong { font-size: var(--fs-l); line-height: 1; }
+.reason-pair { display: grid; gap: 64px; }
+.reason-visual { aspect-ratio: 3 / 2; margin-bottom: 24px; overflow: hidden; }
+.cloth { display: flex; align-items: center; justify-content: center; background: var(--stripe); }
+.cloth span { padding: 24px 16px; background: var(--paper); font: 700 var(--fs-l)/1.2 var(--serif); letter-spacing: .2em; white-space: nowrap; writing-mode: vertical-rl; }
+
+/* 部屋と料金 */
+.plan { display: grid; grid-template-columns: 11fr 11fr 20fr; gap: 8px; margin-top: 40px; }
+.room-cloth { position: relative; display: flex; align-items: flex-end; height: 240px; padding: 8px; background: var(--stripe); border: 1px solid var(--line-inv); overflow: hidden; }
+.room-cloth img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.room-cloth b { position: relative; z-index: 1; padding: 4px 8px; background: var(--paper); color: var(--ink); font: 700 var(--fs-s)/1.2 var(--serif); letter-spacing: .04em; }
+.room h3 { margin-top: 16px; font-size: 18px; letter-spacing: .04em; }
+.room p { margin-top: 8px; line-height: 1.6; }
+.note { font-size: var(--fs-n); line-height: 1.8; }
+.plan + .note { margin-top: 16px; }
+.price { width: 100%; margin-top: 64px; border-collapse: collapse; }
+.price caption { padding-bottom: 16px; font: 700 var(--fs-s)/1.4 var(--serif); letter-spacing: .08em; text-align: left; }
+.price caption small { display: block; margin-top: 8px; font: 400 14px/1.6 var(--sans); letter-spacing: 0; }
+.price th, .price td { padding: 16px 0; border-top: 1px solid var(--line); vertical-align: middle; }
+.price tr:last-child > * { border-bottom: 1px solid var(--line); }
+.price th { font-weight: 500; text-align: left; }
+.price th small { display: block; font-size: 14px; font-weight: 400; }
+.price td { font: 700 28px/1.3 var(--serif); text-align: right; white-space: nowrap; }
+.price td small { font-size: 16px; }
+.rules { margin-top: 40px; }
+.rules > div { display: grid; grid-template-columns: 112px 1fr; gap: 16px; padding: 8px 0; }
+.rules dt { font-family: var(--serif); font-weight: 700; }
+.contact { margin-top: 40px; }
+
+/* 体験 */
+.farm { padding-top: 0; }
+.farm-photo { height: 120vw; max-height: 560px; overflow: hidden; }
+.farm-photo img { object-position: 56% 50%; }
+.farm-text { position: relative; }
+.farm-panel { position: relative; margin: -72px calc(var(--pad) * -1) 0 0; padding: 40px var(--pad) 0 24px; background: var(--paper); }
+.farm-date { margin: 24px 0 0; font: 500 18px/1.6 var(--serif); letter-spacing: .08em; }
+.farm-points { margin-top: 24px; border-bottom: 1px solid var(--line); }
+.farm-points li { padding: 16px 0; border-top: 1px solid var(--line); font: 700 18px/1.6 var(--serif); letter-spacing: .04em; }
+.maison { display: grid; gap: 24px; margin-top: 64px; }
+.maison-photo { aspect-ratio: 4 / 3; margin-left: calc(var(--pad) * -1); overflow: hidden; }
+.maison h3 { font-size: var(--fs-s); letter-spacing: .08em; }
+.maison p { margin-top: 16px; }
+
+/* 運営者 */
+.host { display: flex; flex-direction: row-reverse; justify-content: space-between; gap: 24px; }
+.host-name { flex: none; padding-left: 24px; border-left: 1px solid var(--line); font: 700 var(--fs-l)/1.2 var(--serif); letter-spacing: .24em; writing-mode: vertical-rl; }
+.host-text { align-self: center; }
+
+/* アクセス */
+.routes { margin-top: 40px; }
+.routes > div { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 16px 0; border-top: 1px solid var(--line); }
+.routes dt small { display: block; font-size: 14px; }
+.routes dd { font: 700 18px/1.4 var(--serif); white-space: nowrap; }
+.routes b { font-size: var(--fs-l); line-height: 1; }
+.facts { border-bottom: 1px solid var(--line); }
+.facts > div { display: grid; grid-template-columns: 64px 1fr; gap: 16px; padding: 16px 0; border-top: 1px solid var(--line); }
+.facts dt { font-family: var(--serif); font-weight: 700; }
+.facts .link { margin: -8px 0; }
+.access-grid { display: grid; gap: 40px; }
+.access-grid > * { min-width: 0; }
+.map { margin: 0 calc(var(--pad) * -1); }
+.map iframe { display: block; width: 100%; height: 400px; border: 0; background: var(--ink-mid); filter: saturate(.7); }
+.map .link { margin: 8px var(--pad) 0; }
+
+/* よくある質問 */
+.faq-list { margin-top: 40px; border-bottom: 1px solid var(--line); }
+.faq-item { border-top: 1px solid var(--line); }
+.faq-button { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 72px; padding: 16px 0; border: 0; background: none; color: inherit; font: 700 18px/1.6 var(--serif); letter-spacing: .04em; text-align: left; cursor: pointer; }
+.faq-mark { position: relative; flex: none; width: 16px; height: 16px; }
+.faq-mark::before, .faq-mark::after { content: ""; position: absolute; top: 7px; left: 0; width: 16px; height: 1px; background: currentColor; transition: transform .3s ease; }
+.faq-mark::after { transform: rotate(90deg); }
+.faq-button[aria-expanded="true"] .faq-mark::after { transform: rotate(0); }
+.faq-answer { padding: 0 32px 24px 0; }
+
+/* 最終CTA */
+.final { position: relative; overflow: hidden; background: var(--ink); color: var(--paper); text-align: center; }
+.final .dyed::after { background: rgba(40, 54, 80, .4); }
+.final .wrap { position: relative; padding-top: 120px; padding-bottom: 120px; }
+.final-title { font-size: var(--fs-h); letter-spacing: .08em; line-height: 1.6; }
+.final-text { margin: 24px 0 40px; }
+.final .buttons { grid-template-columns: 1fr; gap: 16px; max-width: 720px; margin: 0 auto; }
+.final .button { min-height: 72px; font-size: 18px; }
+
+/* フッター */
+.footer { padding: 0 0 40px; }
+.footer::before { content: ""; display: block; height: 16px; margin-bottom: 64px; background: var(--stripe); }
+.footer-name { margin-bottom: 16px; font: 700 var(--fs-s)/1.4 var(--serif); letter-spacing: .08em; }
+.footer .note { margin-top: 24px; }
+.footer .credit { margin-top: 40px; color: #5b6579; font-size: 11px; }
+
+/* 固定バー（スマホだけ） */
+.fixed-bar { position: fixed; z-index: 10; inset: auto 0 0; padding-bottom: env(safe-area-inset-bottom); background: var(--accent); }
+/* 固定バー: ファーストビュー表示中は隠し、過ぎてから表示する（FV内のボタンとの重複回避） */
+.fixed-bar { transform: translateY(110%); transition: transform .35s ease; }
+.fixed-bar.bar-on { transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) { .fixed-bar { transition: none; } }
+.fixed-bar a { display: flex; align-items: center; justify-content: center; height: var(--bar); color: var(--on-accent); font-weight: 500; letter-spacing: .08em; text-decoration: none; }
+.fixed-bar a:focus-visible { outline-offset: -8px; }
+
+/* フェードイン */
+.js .fade { opacity: 0; transform: translateY(16px); transition: opacity .6s ease var(--delay, 0s), transform .6s ease var(--delay, 0s); }
+.js .fade.is-visible { opacity: 1; transform: none; }
+
+@media (max-width: 767px) and (max-height: 640px) {
+  :root { --fs-xl: 42px; }
+  .hero-inner { padding-top: 72px; gap: 8px; }
+  .hero-copy { font-size: 20px; }
+}
+@media (max-width: 359px) {
+  .button { font-size: 13px; }
+}
+@media (min-width: 768px) {
+  :root { --fs-xl: 56px; --fs-l: 40px; --fs-h: 32px; --fs-s: 24px; --pad: 40px; --section: 120px; }
+  body { padding-bottom: 0; }
+  .fixed-bar { display: none; }
+  .button { font-size: 16px; }
+  .brand { font-size: 18px; }
+  .header-inner { min-height: 88px; }
+  .hero .dyed img { object-position: 50% 60%; }
+  .hero-inner { padding-top: 120px; padding-bottom: 64px; }
+  .cover { flex: 1; justify-content: flex-start; gap: 64px; }
+  .hero-kind { margin-left: 16px; font-size: 18px; }
+  .hero-brand { letter-spacing: .28em; }
+  .hero-copy { align-self: flex-start; margin-top: 64px; font-size: 24px; }
+  .hero-foot { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; }
+  .hero-sub { margin: 0; }
+  .hero-foot .buttons { flex: none; width: 400px; }
+  .seasons { height: 600px; margin: 64px 0 96px; }
+  .season figcaption { bottom: 40px; height: 160px; font-size: 18px; gap: 16px; }
+  .season strong { font-size: 56px; }
+  .reason-first { display: grid; grid-template-columns: 5fr 6fr; gap: 0 64px; align-items: end; }
+  .reason-pair { grid-template-columns: 1fr 1fr; gap: 40px; }
+  .reason-pair .reason:last-child { padding-top: 96px; }
+  .plan { gap: 16px; margin-top: 64px; }
+  .room-cloth { height: 360px; padding: 16px; }
+  .room-cloth b { padding: 8px 16px; font-size: 32px; }
+  .room h3 { font-size: 24px; }
+  .price-grid { display: grid; grid-template-columns: 6fr 5fr; gap: 64px; align-items: end; margin-top: 96px; }
+  .price { margin-top: 0; }
+  .price td { font-size: 32px; }
+  .farm-photo { height: 640px; max-height: none; }
+  .farm-photo img { object-position: 50% 46%; }
+  .farm-panel { width: 66%; margin: -160px 0 0 auto; padding: 64px 0 0 64px; }
+  .farm-points li { font-size: 20px; }
+  .maison { grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; margin-top: 96px; }
+  .maison-photo { margin-left: 0; }
+  .host { justify-content: center; gap: 96px; }
+  .host-name { padding: 16px 0 16px 64px; }
+  .host-text { max-width: 480px; }
+  .map { margin: 0; }
+  .map .link { margin: 8px 0 0; }
+  .final .wrap { padding-top: 160px; padding-bottom: 160px; }
+  .final .buttons { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .price-grid { grid-template-columns: 1fr; gap: 24px; }
+  .hero-foot .buttons { width: 344px; }
+  .cloth span { padding: 16px; font-size: 32px; }
+}
+@media (min-width: 1024px) {
+  .access-grid { grid-template-columns: 5fr 6fr; gap: 64px; margin-top: 64px; }
+  .routes { margin-top: 0; }
+  .map iframe { height: 520px; }
+  .faq-grid { display: grid; grid-template-columns: 4fr 7fr; gap: 64px; }
+  .faq-list { margin-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+<script>document.documentElement.classList.add("js");</script>
+<noscript><style>.fixed-bar{transform:none!important}</style></noscript>
+</head>
+<body>
+
+<!-- ヘッダー -->
+<header class="header">
+  <div class="wrap header-inner">
+    <p class="brand">ゲストハウス いわしろの家</p>
+    <a class="header-tel" href="tel:08063720832">電話する</a>
+  </div>
+</header>
+
+<main>
+
+<!-- ファーストビュー -->
+<section class="hero">
+  <div class="dyed"><img src="https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w" sizes="100vw" width="1600" height="1067" alt="霧が流れる谷と、深い緑の里山の斜面" loading="eager" fetchpriority="high" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1425913397330-cf8af2ff40a1?q=80&amp;w=800&amp;auto=format&amp;fit=crop'"></div>
+  <div class="wrap hero-inner">
+    <div class="cover">
+      <h1 class="hero-name"><span class="hero-kind">ゲストハウス</span> <span class="hero-brand">いわしろの家</span></h1>
+      <p class="hero-copy"><span class="phrase">日本の原風景が残る、</span><br><span class="phrase">岩代の里山に泊まる。</span></p>
+    </div>
+    <div class="hero-foot">
+      <p class="hero-sub"><span class="phrase">福島県二本松市、全室個室の宿。</span><br><span class="phrase">農業体験の講師は、地域の農家さんです。</span></p>
+      <div class="buttons">
+        <a class="button button-tel" href="tel:08063720832">電話で予約する</a>
+        <a class="button" href="mailto:yourhome.iwashiro@gmail.com?subject=%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%A6%E9%80%A3%E7%B5%A1%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F">メールで問い合わせる</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 選ばれる理由 -->
+<section class="section" aria-labelledby="reason-title">
+  <div class="wrap">
+    <p class="label" lang="en">REASON</p>
+    <h2 class="title" id="reason-title"><span class="phrase">里山の景色も人も、</span><span class="phrase">すぐそばにある宿</span></h2>
+    <article class="reason reason-first fade">
+      <div>
+        <span class="reason-number">01</span>
+        <h3>四季ごとに、山の色が変わる</h3>
+      </div>
+      <p>岩代は、千年以上の歴史が息づく地域です。静かな里山に、「日本の原風景」が残っています。</p>
+    </article>
+  </div>
+  <div class="seasons">
+    <figure class="season"><img src="https://images.unsplash.com/photo-1462275646964-a0e3386b89fa?q=80&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1462275646964-a0e3386b89fa?q=80&amp;w=400&amp;h=600&amp;auto=format&amp;fit=crop 400w, https://images.unsplash.com/photo-1462275646964-a0e3386b89fa?q=80&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop 800w" sizes="(min-width:768px) 25vw, 200px" width="800" height="1200" alt="青空の下で枝いっぱいに咲く桜" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1522383225653-ed111181a951?q=80&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop'"><figcaption><strong>春</strong>山桜</figcaption></figure>
+    <figure class="season"><img src="https://images.unsplash.com/photo-1559628233-100c798642d4?q=80&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1559628233-100c798642d4?q=80&amp;w=400&amp;h=600&amp;auto=format&amp;fit=crop 400w, https://images.unsplash.com/photo-1559628233-100c798642d4?q=80&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop 800w" sizes="(min-width:768px) 25vw, 200px" width="800" height="1200" alt="深い緑の山あいに広がる棚田" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?q=80&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop'"><figcaption><strong>夏</strong>深い緑</figcaption></figure>
+    <figure class="season"><img src="https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?q=80&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?q=80&amp;w=400&amp;h=600&amp;auto=format&amp;fit=crop 400w, https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?q=80&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop 800w" sizes="(min-width:768px) 25vw, 200px" width="800" height="1200" alt="朝日に照らされて赤く色づいた森" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1507371341162-763b5e419408?q=80&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop'"><figcaption><strong>秋</strong>紅葉</figcaption></figure>
+    <figure class="season"><img src="https://images.unsplash.com/photo-1491002052546-bf38f186af56?q=80&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1491002052546-bf38f186af56?q=80&amp;w=400&amp;h=600&amp;auto=format&amp;fit=crop 400w, https://images.unsplash.com/photo-1491002052546-bf38f186af56?q=80&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop 800w" sizes="(min-width:768px) 25vw, 200px" width="800" height="1200" alt="雪原と、雪もやに包まれた針葉樹の森" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1477601263568-180e2c6d046e?q=80&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop'"><figcaption><strong>冬</strong>静寂</figcaption></figure>
+  </div>
+  <div class="wrap reason-pair">
+    <article class="reason fade">
+      <div class="reason-visual cloth" aria-hidden="true"><span>全室個室</span></div>
+      <span class="reason-number">02</span>
+      <h3>ひとりでも、6名でも個室</h3>
+      <p>洋間が2室、和室が1室あります。洋間はシングルで、和室は最大6名まで使えます。長期滞在もご相談ください。</p>
+    </article>
+    <article class="reason fade" style="--delay:.1s">
+      <div class="reason-visual"><img src="https://images.unsplash.com/photo-1622383563227-04401ab4e5ea?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1622383563227-04401ab4e5ea?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1622383563227-04401ab4e5ea?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width:768px) 490px, 100vw" width="1200" height="800" alt="軍手をはめて苗を土ごと持ち上げる手元" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1492496913980-501348b61469?q=80&amp;w=800&amp;auto=format&amp;fit=crop'"></div>
+      <span class="reason-number">03</span>
+      <h3>講師は、本物の農家さん</h3>
+      <p>地域で暮らす農家さんから、直接学べます。農業のリアルな姿を知る、特別プログラムです。</p>
+    </article>
+  </div>
+</section>
+
+<!-- 部屋と料金 -->
+<section class="section dark" id="rooms" aria-labelledby="rooms-title">
+  <div class="wrap">
+    <p class="label" lang="en">ROOM &amp; PRICE</p>
+    <h2 class="title" id="rooms-title"><span class="phrase">3つの部屋は、</span><span class="phrase">どれも気がねない個室</span></h2>
+    <div class="plan fade">
+      <article class="room">
+        <div class="room-cloth"><img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?q=80&amp;w=800&amp;auto=format&amp;fit=crop" width="800" height="600" alt="白い寝具のベッドと窓のある、明るい洋間" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1595526051245-4506e0005bd0?q=80&amp;w=800&amp;auto=format&amp;fit=crop'"><b>201</b></div>
+        <h3>洋間 201</h3>
+        <p>11㎡<br>2名まで</p>
+      </article>
+      <article class="room">
+        <div class="room-cloth"><img src="https://images.unsplash.com/photo-1595526051245-4506e0005bd0?q=80&amp;w=800&amp;auto=format&amp;fit=crop" width="800" height="600" alt="グレーの寝具のベッドが置かれた、落ち着いた洋間" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?q=80&amp;w=800&amp;auto=format&amp;fit=crop'"><b>202</b></div>
+        <h3>洋間 202</h3>
+        <p>11㎡<br>2名まで</p>
+      </article>
+      <article class="room">
+        <div class="room-cloth"><img src="https://images.unsplash.com/photo-1610333684078-c89bd57f2e46?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" width="1200" height="800" alt="障子と布団のある和室。窓の向こうに里山が見える" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1595880275563-f9a6e74b0a8c?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'"><b>203</b></div>
+        <h3>和室</h3>
+        <p>20㎡<br>最大6名まで</p>
+      </article>
+    </div>
+    <p class="note">写真の横幅は、部屋の広さの比率に合わせています。</p>
+    <div class="price-grid">
+      <table class="price fade">
+        <caption>宿泊料金<small>お一人様・一泊・税込</small></caption>
+        <tbody>
+          <tr><th scope="row">洋室<small>201・202／大人</small></th><td>6,000<small>円〜</small></td></tr>
+          <tr><th scope="row">和室<small>203／大人</small></th><td>7,000<small>円〜</small></td></tr>
+          <tr><th scope="row">子供<small>5歳〜7歳</small></th><td>3,500<small>円〜</small></td></tr>
+          <tr><th scope="row">乳幼児<small>5歳未満</small></th><td>無料</td></tr>
+        </tbody>
+      </table>
+      <div class="fade">
+        <dl class="rules">
+          <div><dt>チェックイン</dt><dd>15:00から（20時を過ぎる場合は事前にご相談ください）</dd></div>
+          <div><dt>チェックアウト</dt><dd>10:00まで（過ぎる場合は30分ごとに500円を頂く場合がございます）</dd></div>
+          <div><dt>カード払い</dt><dd>Airbnbからの予約でのみ使えます</dd></div>
+          <div><dt>設備</dt><dd>トイレ・浴室は共有。<span class="phrase">Wi-Fi</span>と冷暖房を完備。スマホ充電器は無料で貸し出します</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="buttons contact">
+      <a class="button button-tel" href="tel:08063720832">電話で予約する</a>
+      <a class="button" href="mailto:yourhome.iwashiro@gmail.com?subject=%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%A6%E9%80%A3%E7%B5%A1%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F">メールで問い合わせる</a>
+    </div>
+  </div>
+</section>
+
+<!-- 体験の紹介 -->
+<section class="section farm" id="farm" aria-labelledby="farm-title">
+  <div class="farm-photo"><img src="https://images.unsplash.com/photo-1461354464878-ad92f492a5a0?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1461354464878-ad92f492a5a0?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1461354464878-ad92f492a5a0?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w" sizes="100vw" width="1600" height="1067" alt="収穫したミニトマトの器を手渡す、軍手の手と素手" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?q=80&amp;w=800&amp;auto=format&amp;fit=crop'"></div>
+  <div class="wrap farm-text">
+    <div class="farm-panel">
+      <p class="label" lang="en">EXPERIENCE</p>
+      <h2 class="title" id="farm-title"><span class="phrase">農家さんに習うと、</span><span class="phrase">農業の素顔が見えてくる</span></h2>
+      <p class="farm-date">2026年2月スタートの新プログラム</p>
+      <ul class="farm-points fade">
+        <li>地域で暮らす農家さんが講師</li>
+        <li>農業のリアルな姿を知る</li>
+        <li>作物づくりの楽しさを体験する</li>
+      </ul>
+    </div>
+    <div class="maison fade">
+      <div class="maison-photo"><img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1625246333195-78d9c38ad449?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width:768px) 490px, 100vw" width="1200" height="900" alt="畑の畝に沿って伸びる若い作物の葉" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1589923188900-85dae523342b?q=80&amp;w=800&amp;auto=format&amp;fit=crop'"></div>
+      <div>
+        <h3><span class="phrase">移住の相談も、</span><span class="phrase">気軽にどうぞ</span></h3>
+        <p>移住相談団体「いわしろMaison」との共同企画です。移住や地域の暮らしについても相談できます。</p>
+        <p>各種体験は事前予約が必須で、実費は別途です。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 運営者の紹介 -->
+<section class="section tint" aria-labelledby="host-title">
+  <div class="wrap host fade">
+    <p class="host-name">間嶋 則之</p>
+    <div class="host-text">
+      <p class="label" lang="en">HOST</p>
+      <h2 class="title" id="host-title"><span class="phrase">この家を開く、</span><span class="phrase">間嶋さん</span></h2>
+      <p class="lead">運営者は、間嶋 則之さんです。福島県の住宅宿泊事業の届出一覧に、名前が載っています。</p>
+    </div>
+  </div>
+</section>
+
+<!-- アクセス -->
+<section class="section dark" id="access" aria-labelledby="access-title">
+  <div class="wrap">
+    <p class="label" lang="en">ACCESS</p>
+    <h2 class="title" id="access-title"><span class="phrase">二本松駅から車で25分。</span><span class="phrase">送迎もできます</span></h2>
+    <div class="access-grid">
+      <div class="fade">
+        <dl class="routes">
+          <div><dt>JR東北本線 二本松駅<small>駅からの送迎可</small></dt><dd>車で<b>25</b>分</dd></div>
+          <div><dt>東北道 二本松IC</dt><dd><b>25</b>分</dd></div>
+          <div><dt>磐越道 船引三春IC</dt><dd><b>22</b>分</dd></div>
+        </dl>
+        <dl class="facts">
+          <div><dt>住所</dt><dd>福島県二本松市西新殿字母養内25</dd></div>
+          <div><dt>駐車場</dt><dd>無料</dd></div>
+          <div><dt>電話</dt><dd><a class="link" href="tel:08063720832">080-6372-0832</a></dd></div>
+          <div><dt>メール</dt><dd><a class="link" href="mailto:yourhome.iwashiro@gmail.com?subject=%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%A6%E9%80%A3%E7%B5%A1%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F">yourhome.iwashiro@gmail.com</a></dd></div>
+        </dl>
+      </div>
+      <div class="map">
+        <iframe src="https://maps.google.com/maps?q=%E7%A6%8F%E5%B3%B6%E7%9C%8C%E4%BA%8C%E6%9C%AC%E6%9D%BE%E5%B8%82%E8%A5%BF%E6%96%B0%E6%AE%BF%E5%AD%97%E6%AF%8D%E9%A4%8A%E5%86%8525&amp;output=embed" title="ゲストハウス いわしろの家の地図" width="600" height="400" loading="lazy"></iframe>
+        <a class="link" href="https://maps.google.com/maps?q=%E7%A6%8F%E5%B3%B6%E7%9C%8C%E4%BA%8C%E6%9C%AC%E6%9D%BE%E5%B8%82%E8%A5%BF%E6%96%B0%E6%AE%BF%E5%AD%97%E6%AF%8D%E9%A4%8A%E5%86%8525" target="_blank" rel="noopener">Googleマップで道順を見る</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- よくある質問 -->
+<section class="section" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <div>
+      <p class="label" lang="en">FAQ</p>
+      <h2 class="title" id="faq-title"><span class="phrase">泊まる前に、</span><span class="phrase">気になる3つのこと</span></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-1">食事は付いていますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+        <p class="faq-answer" id="faq-1">基本的に付いていません。ご希望の方は、予約時にご相談ください。自炊する場合は、予約時にキッチンの利用予約が必要です。</p>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-2">何を持っていけばいいですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+        <p class="faq-answer" id="faq-2">パジャマなどをお持ちください。タオル類とシャンプー類は、宿に用意があります。歯ブラシは有料です。</p>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-3">ペットを連れて行けますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+        <p class="faq-answer" id="faq-3">ご予約の前に必ずご相談ください。室内へのペットの入室は、特別な場合を除き原則できないためです。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 最終CTA -->
+<section class="final" aria-labelledby="final-title">
+  <div class="dyed"><img src="https://images.unsplash.com/photo-1425913397330-cf8af2ff40a1?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1425913397330-cf8af2ff40a1?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1425913397330-cf8af2ff40a1?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w" sizes="100vw" width="1600" height="1067" alt="朝の光が差し込む静かな林" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?q=80&amp;w=800&amp;auto=format&amp;fit=crop'"></div>
+  <div class="wrap fade">
+    <p class="label" lang="en">CONTACT</p>
+    <h2 class="final-title" id="final-title"><span class="phrase">日本の原風景が残る、</span><span class="phrase">岩代の里山に泊まる。</span></h2>
+    <p class="final-text"><span class="phrase">宿泊も、農業体験も、送迎も。</span><span class="phrase">電話かメールでご相談ください。</span></p>
+    <div class="buttons">
+      <a class="button button-tel" href="tel:08063720832">電話で予約する</a>
+      <a class="button" href="mailto:yourhome.iwashiro@gmail.com?subject=%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%A6%E9%80%A3%E7%B5%A1%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F">メールで問い合わせる</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- フッター -->
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-name">ゲストハウス いわしろの家</p>
+    <p>福島県二本松市西新殿字母養内25</p>
+    <p><a class="link" href="tel:08063720832">080-6372-0832</a></p>
+    <p><a class="link" href="mailto:yourhome.iwashiro@gmail.com?subject=%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%A6%E9%80%A3%E7%B5%A1%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F">yourhome.iwashiro@gmail.com</a></p>
+    <p class="note">このサイトはゲストハウス いわしろの家の紹介ページです。写真はイメージです。</p>
+    <p class="credit">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- スマホ用の固定バー -->
+<div class="fixed-bar"><a href="tel:08063720832">電話する</a></div>
+
+<script>
+(function () {
+  // よくある質問の開閉
+  document.querySelectorAll(".faq-button").forEach(function (button) {
+    var answer = document.getElementById(button.getAttribute("aria-controls"));
+    answer.hidden = true;
+    button.addEventListener("click", function () {
+      var open = button.getAttribute("aria-expanded") === "true";
+      button.setAttribute("aria-expanded", String(!open));
+      answer.hidden = open;
+    });
+  });
+  // スクロールに合わせたフェードイン
+  var items = document.querySelectorAll(".fade");
+  if (!("IntersectionObserver" in window)) {
+    items.forEach(function (item) { item.classList.add("is-visible"); });
+    return;
+  }
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("is-visible");
+      observer.unobserve(entry.target);
+    });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  items.forEach(function (item) { observer.observe(item); });
+})();
+</script>
+
+<script>
+/* 固定バー: ファーストビューを過ぎてから表示する */
+(function () {
+  var bar = document.querySelector('.fixed-bar');
+  var hero = document.querySelector('.hero');
+  if (!bar) return;
+  if (!hero || !('IntersectionObserver' in window)) { bar.classList.add('bar-on'); return; }
+  new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) { bar.classList.toggle('bar-on', !entry.isIntersecting); });
+  }, { threshold: 0 }).observe(hero);
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
